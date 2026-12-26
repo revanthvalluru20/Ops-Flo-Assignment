@@ -1,0 +1,182 @@
+[
+  {
+    "case_id": 1,
+    "case_type": "normal",
+    "complaint": "The electrical wiring is damaged and sparks are visible.",
+    "category": "Electrical",
+    "priority": "High",
+    "provider": "rule_based",
+    "category_scores": {
+      "Electrical": 6,
+      "Mechanical": 0,
+      "Sensor": 0
+    },
+    "is_ambiguous": false,
+    "explanation": "Category (Electrical): Matched Electrical signal(s): electrical wiring, sparks (score=6). Priority (High): High-severity safety or downtime signal(s): smoke, fire, or electrical hazard ('electrical wiring is damaged'), smoke, fire, or electrical hazard ('sparks')."
+  },
+  {
+    "case_id": 2,
+    "case_type": "normal",
+    "complaint": "The conveyor belt is producing unusual noise.",
+    "category": "Mechanical",
+    "priority": "Medium",
+    "provider": "rule_based",
+    "category_scores": {
+      "Electrical": 0,
+      "Mechanical": 4,
+      "Sensor": 0
+    },
+    "is_ambiguous": false,
+    "explanation": "Category (Mechanical): Matched Mechanical signal(s): conveyor belt, noise (score=4). Priority (Medium): Moderate maintenance signal(s): unusual vibration or persistent noise ('unusual noise')."
+  },
+  {
+    "case_id": 3,
+    "case_type": "normal",
+    "complaint": "The temperature sensor is not displaying readings.",
+    "category": "Sensor",
+    "priority": "Medium",
+    "provider": "rule_based",
+    "category_scores": {
+      "Electrical": 0,
+      "Mechanical": 0,
+      "Sensor": 6
+    },
+    "is_ambiguous": false,
+    "explanation": "Category (Sensor): Matched Sensor signal(s): temperature sensor, not displaying readings (score=6). Priority (Medium): Moderate maintenance signal(s): sensor malfunction or unresponsive ('sensor is not displaying')."
+  },
+  {
+    "case_id": 4,
+    "case_type": "normal",
+    "complaint": "The machine has stopped due to severe overheating.",
+    "category": "Unknown",
+    "priority": "High",
+    "provider": "rule_based",
+    "category_scores": {
+      "Electrical": 0,
+      "Mechanical": 0,
+      "Sensor": 0
+    },
+    "is_ambiguous": false,
+    "explanation": "Category (Unknown): Insufficient domain-specific evidence to reliably map the complaint to Electrical, Mechanical, or Sensor. Priority (High): High-severity safety or downtime signal(s): equipment stopped / downtime ('machine has stopped'), serious overheating ('overheating')."
+  },
+  {
+    "case_id": 5,
+    "case_type": "edge_case",
+    "complaint": "Something is wrong with the machine.",
+    "category": "Unknown",
+    "priority": "Low",
+    "provider": "rule_based",
+    "category_scores": {
+      "Electrical": 0,
+      "Mechanical": 0,
+      "Sensor": 0
+    },
+    "is_ambiguous": false,
+    "explanation": "Category (Unknown): Insufficient domain-specific evidence to reliably map the complaint to Electrical, Mechanical, or Sensor. Priority (Low): No immediate safety, downtime, efficiency, vibration, noise, or sensor-malfunction indicators detected; defaulted to Low pending triage."
+  },
+  {
+    "case_id": 6,
+    "case_type": "normal",
+    "complaint": "The bearing is vibrating excessively.",
+    "category": "Mechanical",
+    "priority": "Medium",
+    "provider": "rule_based",
+    "category_scores": {
+      "Electrical": 0,
+      "Mechanical": 4,
+      "Sensor": 0
+    },
+    "is_ambiguous": false,
+    "explanation": "Category (Mechanical): Matched Mechanical signal(s): bearing, vibrating (score=4). Priority (Medium): Moderate maintenance signal(s): unusual vibration or persistent noise ('vibrating')."
+  },
+  {
+    "case_id": 7,
+    "case_type": "normal",
+    "complaint": "The pressure sensor readings are fluctuating.",
+    "category": "Sensor",
+    "priority": "Medium",
+    "provider": "rule_based",
+    "category_scores": {
+      "Electrical": 0,
+      "Mechanical": 0,
+      "Sensor": 6
+    },
+    "is_ambiguous": false,
+    "explanation": "Category (Sensor): Matched Sensor signal(s): pressure sensor, readings are fluctuating (score=6). Priority (Medium): Moderate maintenance signal(s): sensor malfunction or unresponsive ('sensor readings are fluctuating')."
+  },
+  {
+    "case_id": 8,
+    "case_type": "edge_case",
+    "complaint": "The motor is overheating and producing a burning smell.",
+    "category": "Unknown",
+    "priority": "High",
+    "provider": "rule_based",
+    "category_scores": {
+      "Electrical": 0,
+      "Mechanical": 0,
+      "Sensor": 0
+    },
+    "is_ambiguous": false,
+    "explanation": "Category (Unknown): Insufficient domain-specific evidence to reliably map the complaint to Electrical, Mechanical, or Sensor. Priority (High): High-severity safety or downtime signal(s): serious overheating ('overheating'), smoke, fire, or electrical hazard ('burning smell')."
+  },
+  {
+    "case_id": 9,
+    "case_type": "edge_case",
+    "complaint": "The conveyor belt is jammed and the electrical wiring is damaged.",
+    "category": "Unknown",
+    "priority": "High",
+    "provider": "rule_based",
+    "category_scores": {
+      "Electrical": 3,
+      "Mechanical": 5,
+      "Sensor": 0
+    },
+    "is_ambiguous": true,
+    "explanation": "Category (Unknown): Ambiguous multi-fault evidence between Mechanical (score=5) and Electrical (score=3); returning Unknown per ambiguity policy. Priority (High): High-severity safety or downtime signal(s): smoke, fire, or electrical hazard ('electrical wiring is damaged')."
+  },
+  {
+    "case_id": 10,
+    "case_type": "edge_case",
+    "complaint": "Minor rattling noise from the conveyor belt cover during startup.",
+    "category": "Mechanical",
+    "priority": "Low",
+    "provider": "rule_based",
+    "category_scores": {
+      "Electrical": 0,
+      "Mechanical": 6,
+      "Sensor": 0
+    },
+    "is_ambiguous": false,
+    "explanation": "Category (Mechanical): Matched Mechanical signal(s): conveyor belt, rattling, noise (score=6). Priority (Low): Explicit minor/non-critical indicator(s) with no safety or downtime hazard: minor non-critical symptom ('minor rattling')."
+  },
+  {
+    "case_id": 11,
+    "case_type": "edge_case",
+    "complaint": "The vibration sensor is giving erratic readings.",
+    "category": "Sensor",
+    "priority": "Medium",
+    "provider": "rule_based",
+    "category_scores": {
+      "Electrical": 0,
+      "Mechanical": 0,
+      "Sensor": 6
+    },
+    "is_ambiguous": false,
+    "explanation": "Category (Sensor): Matched Sensor signal(s): vibration sensor, erratic readings (score=6). Priority (Medium): Moderate maintenance signal(s): sensor malfunction or unresponsive ('sensor is giving erratic')."
+  },
+  {
+    "case_id": 12,
+    "case_type": "edge_case",
+    "complaint": "The temperature sensor stopped responding.",
+    "category": "Sensor",
+    "priority": "Medium",
+    "provider": "rule_based",
+    "category_scores": {
+      "Electrical": 0,
+      "Mechanical": 0,
+      "Sensor": 3
+    },
+    "is_ambiguous": false,
+    "explanation": "Category (Sensor): Matched Sensor signal(s): temperature sensor (score=3). Priority (Medium): Moderate maintenance signal(s): sensor malfunction or unresponsive ('sensor stopped responding')."
+  }
+]

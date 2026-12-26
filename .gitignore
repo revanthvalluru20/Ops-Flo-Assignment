@@ -1,0 +1,45 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# SQLite runtime database artifacts
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Task 4 runtime vector DB, logs, and temporary outputs
+rag-maintenance-assistant/vector_db/*
+!rag-maintenance-assistant/vector_db/.gitkeep
+rag-maintenance-assistant/logs/*
+!rag-maintenance-assistant/logs/.gitkeep
+rag-maintenance-assistant/outputs/*
+!rag-maintenance-assistant/outputs/.gitkeep
+
+# Temporary files
+*.tmp
+*.temp
+
+# Jupyter and IDE/OS files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

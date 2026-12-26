@@ -1,0 +1,8 @@
+{
+  "id": 8,
+  "complaint": "2",
+  "category": "Unknown",
+  "priority": "Low",
+  "created_at": "2026-12-26T07:34:32Z",
+  "explanation": "Category (Unknown): Insufficient domain-specific evidence to reliably map the complaint to Electrical, Mechanical, or Sensor. Priority (Low): No immediate safety, downtime, efficiency, vibration, noise, or sensor-malfunction indicators detected; defaulted to Low pending triage."
+}

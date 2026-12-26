@@ -1,0 +1,154 @@
+GENERAL PREVENTIVE MAINTENANCE REFERENCE GUIDE
+Document Type: Demonstration / Reference Material Only
+Scope: Industrial rotating equipment and material handling assets
+
+IMPORTANT NOTICE:
+This document is demonstration and reference material prepared for software
+testing and Retrieval-Augmented Generation (RAG) evaluation. It intentionally
+does not prescribe manufacturer-specific maintenance limits, torque values,
+lubrication quantities, or plant-specific safety procedures. Always consult
+the original equipment manufacturer (OEM) manual, site engineering standards,
+and approved lockout/tagout (LOTO) procedures before performing maintenance.
+
+1. PURPOSE OF PREVENTIVE MAINTENANCE
+Preventive maintenance (PM) consists of planned inspections, cleaning,
+condition checks, and scheduled servicing designed to detect early signs of
+degradation before unplanned equipment stoppages occur. A consistent PM
+program helps maintenance teams transition from purely reactive repairs to
+structured reliability practices, lowers unexpected downtime risk, and builds
+an accurate historical record of asset health over time.
+
+Before starting any inspection or servicing activity, technicians should verify
+that the work is covered by an approved work permit and follow site-specific
+energy isolation and personal protective equipment policies. Observations made
+during routine walk-downs should distinguish between normal wear patterns,
+developing anomalies that require monitoring, and acute hazards that require
+immediate escalation to operations supervision.
+
+2. INSPECTION INTERVALS
+General preventive maintenance programs commonly organize tasks into tiered
+inspection intervals rather than applying a single schedule to every asset.
+The exact interval for any machine must be taken from the OEM manual, operating
+duty cycle, environmental exposure (such as dust, moisture, or heat), and
+historical failure trends.
+
+Common organizational tiers include:
+- Shift-level or daily visual checks: Conducted during normal operation to
+  confirm guards are in place, indicators and alarms display plausible values,
+  abnormal odors or smoke are absent, and no new leaks, loose hardware, or
+  unusual sounds are present around accessible equipment.
+- Weekly or bi-weekly functional checks: Focused on cleanliness around cooling
+  intakes and enclosures, visible belt tracking and tension appearance, oil
+  sight-glass levels where fitted, and confirmation that automated warning
+  notifications are transmitting to the control interface.
+- Monthly or quarterly condition checks: Typically scheduled to collect trend
+  measurements such as vibration readings, surface temperature scans, motor
+  current observations, and fastener condition assessments according to the
+  plant reliability plan.
+- Semi-annual or annual planned shutdown inspections: Performed during planned
+  outages when equipment can be safely isolated, allowing internal inspections
+  of bearings, couplings, electrical terminations, seals, insulation, and
+  protective devices using qualified specialists and OEM specifications.
+
+When an asset runs under heavy load, frequent start-stop cycling, or harsh
+ambient conditions, reliability engineers often tighten inspection intervals
+based on documented operating evidence rather than relying on calendar time
+alone. Any change to a PM interval should be formally reviewed and recorded
+in the maintenance management system.
+
+3. MAINTENANCE DOCUMENTATION
+Clear, traceable maintenance documentation ensures continuity across shifts,
+supports root-cause analysis, and satisfies internal audit and compliance
+expectations. Every completed inspection or corrective intervention should
+create a structured record containing:
+- Unique work order or ticket identifier and completion timestamp.
+- Asset identifier, functional location, and equipment category.
+- Technician or team responsible for the inspection or repair.
+- Task checklist status showing what was inspected, cleaned, adjusted, or
+  replaced, along with any deferred items and the rationale for deferral.
+- Objective observations and measurements, including units, sensor location,
+  and whether the equipment was running, idling, or stopped when observed.
+- Parts, consumables, and lubricant types used, referencing OEM part numbers
+  when applicable so compatibility can be verified during future work.
+- Follow-up recommendations, target review dates, and photos or sketches when
+  physical wear, discoloration, or damage is identified.
+
+Incomplete entries such as "checked OK" or "fixed issue" offer limited diagnostic
+value. Writing specific, factual descriptions (for example, noting which side
+of a belt showed edge wear or which bearing housing felt warmer than baseline)
+makes it far easier to detect recurring issues during later reliability reviews.
+After closing a work order, supervisors should verify that documentation is
+stored in the central computerized maintenance management system (CMMS) or
+approved logbook and linked to the asset history.
+
+4. FAULT REPORTING
+Prompt and structured fault reporting enables maintenance planners to triage
+risk, allocate the right trade (electrical, mechanical, or instrumentation),
+and schedule repairs before minor defects escalate into major downtime.
+Personnel observing an equipment abnormality should submit a fault report that
+captures:
+- Equipment name, line number, and exact location on the shop floor.
+- Date, time, and operating state when the symptom was first noticed (for
+  example, startup, steady load, high throughput, or idle).
+- Clear description of the observable symptom using plain, factual language
+  (such as unusual vibration, rattling sound, erratic sensor readout, visible
+  oil seepage, burning odor, or tripped protective device).
+- Immediate containment actions already taken, such as reducing line speed,
+  placing an area barrier, notifying the shift supervisor, or stopping the
+  machine using normal or emergency controls.
+- Perceived operational or safety impact, highlighting whether production has
+  stopped, efficiency is reduced, or a potential safety hazard exists.
+
+Do not attempt to guess a root cause or override safety interlocks while
+filing a report. When the symptom involves smoke, fire, electrical arcing,
+exposed wiring, severe overheating, or an unsafe mechanical condition, escalate
+verbally to the shift supervisor and site emergency contacts immediately in
+addition to submitting the formal fault ticket. If the complaint is unclear
+or lacks sufficient detail, planners should classify it for field triage rather
+than dispatching an unverified repair task.
+
+5. EQUIPMENT CONDITION MONITORING
+Condition monitoring tracks physical indicators of equipment health over time
+to detect emerging faults before functional failure. Unlike purely calendar-
+based servicing, condition monitoring relies on consistent baseline comparisons
+taken under similar load and operating conditions.
+
+Core monitoring techniques include:
+- Vibration analysis: Periodic or continuous monitoring of bearing housings,
+  gearboxes, and rotating shafts helps highlight misalignment, imbalance,
+  looseness, or bearing wear. Trends should be compared against established
+  asset baselines and site-approved standards rather than single isolated
+  readings.
+- Thermography and temperature trending: Non-contact infrared scans and
+  installed temperature sensors help identify localized hot spots in motor
+  housings, bearings, cooling ducts, and electrical connections. Sudden upward
+  drift relative to historical operating temperatures warrants closer inspection.
+- Acoustic and ultrasonic listening: Detecting changes in friction, air leaks,
+  bearing noise, or electrical discharge patterns before audible failure noises
+  become severe.
+- Lubrication and fluid condition checks: Observing lubricant color, odor,
+  cloudiness, or visible contamination, and submitting laboratory oil samples
+  where supported by the site reliability program to assess wear particles and
+  moisture ingress.
+- Electrical and process parameter trending: Reviewing phase current balance,
+  voltage stability, power draw, pressure, and flow trends alongside sensor
+  calibration status so instrument drift is distinguished from genuine process
+  or mechanical changes.
+
+Condition monitoring instruments themselves require periodic verification and
+calibration according to OEM guidance. A sudden step-change in a single sensor
+value should be cross-checked with an independent instrument or physical
+inspection before initiating intrusive repairs. Integrating condition-monitoring
+findings into regular reliability meetings ensures that preventive schedules,
+spare-parts planning, and operator training evolve continuously with actual
+plant performance.
+
+6. CONTINUOUS IMPROVEMENT AND RECORD REVIEW
+At regular intervals, maintenance supervisors and reliability engineers should
+review completed PM logs, fault reports, and condition-monitoring trends
+together. Recurring defects on the same asset often indicate an underlying
+cause such as chronic misalignment, inadequate contamination protection,
+improper operating load, or mismatched maintenance intervals. Documenting
+lessons learned, updating inspection checklists based on verified findings,
+and archiving outdated reference sheets ensures that technicians always rely
+on current, approved maintenance documentation.
